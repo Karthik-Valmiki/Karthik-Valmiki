@@ -3,7 +3,9 @@
 **Backend Developer** · APIs · Data Pipelines · Distributed Systems
 
 I build backend applications and APIs using Python, FastAPI, PostgreSQL, Redis, and Docker, with a focus on reliable services and practical engineering.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://karthikvalmiki.pages.dev/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-valmiki-071533340)
 ---
 
 ### Tech Stack
@@ -27,7 +29,7 @@ Asynchronous job queue built with FastAPI, PostgreSQL, and Redis for background 
 **[GeoLint](https://github.com/Karthik-Valmiki/GeoLint)**  
 Asynchronous processing pipeline for geospatial vector files.
 
-**[Agent Skill Marketplace](https://github.com/Karthik-Valmiki/Agent_Skill_MarketPlace)**  
+**[Kanon](https://github.com/Karthik-Valmiki/Kanon)**  
 Platform for website auditing, AI discoverability, and agent skill evaluation.
 
 ---
