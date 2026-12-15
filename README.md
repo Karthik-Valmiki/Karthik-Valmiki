@@ -1,35 +1,32 @@
 # Karthik Valmiki
 
-**Backend Developer** · APIs · Data Pipelines · Distributed Systems
+**Backend Developer**  
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://karthikvalmiki.pages.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-valmiki-071533340)
 
-I build backend applications and APIs using Python, FastAPI, PostgreSQL, Redis, and Docker, with a focus on reliable services and practical engineering.
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://karthikvalmiki.pages.dev/)
+I work on backend services, asynchronous job queues, and data ingestion pipelines. My primary interest is in building reliable distributed systems, transactional APIs, and background workers using Python, Go, PostgreSQL, and Redis.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-valmiki-071533340)
 ---
 
-### Tech Stack
-
-| Area | Technologies |
-|---|---|
-| **Languages** | Python, SQL, JavaScript|
-| **Backend** | FastAPI, REST APIs, SQLAlchemy |
-| **Data & Messaging** | PostgreSQL, Redis |
-| **Infrastructure** | Docker, Git, GitHub Actions |
-| **Testing & Performance** | pytest, k6 |
-
-### Projects I am Particularly Proud of
+### Projects
 
 **[VERO SafeGuard](https://github.com/Karthik-Valmiki/VERO_SafeGuard)**  
-Parametric insurance platform designed to automate payouts during real-world disruptions.
+Parametric insurance engine that tracks external disruption events and automates claim payouts.
 
 **[AsyncZ](https://github.com/Karthik-Valmiki/AsyncZ)**  
-Asynchronous job queue built with FastAPI, PostgreSQL, and Redis for background task processing.
+Asynchronous job queue and worker system built with FastAPI, PostgreSQL, and Redis for background task execution.
 
 **[GeoLint](https://github.com/Karthik-Valmiki/GeoLint)**  
-Asynchronous processing pipeline for geospatial vector files.
+Asynchronous ingestion and validation pipeline for processing geospatial vector files.
 
 **[Kanon](https://github.com/Karthik-Valmiki/Kanon)**  
-Platform for website auditing, AI discoverability, and agent skill evaluation.
+Platform for website auditing, AI discoverability checks, and agent skill evaluation.
 
 ---
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,go,js,fastapi,postgres,redis,docker,git,githubactions" alt="Tech Stack Icons" />
+</p>
+
+SQL · SQLAlchemy · REST APIs · pytest · k6
