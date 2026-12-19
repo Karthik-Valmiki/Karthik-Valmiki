@@ -1,7 +1,7 @@
 # Karthik Valmiki
 
 **Backend Developer**  
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://karthikvalmiki.pages.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthik-valmiki-071533340)
+<a href="https://pages.dev"><img src="https://shields.io" height="23" alt="Portfolio" /></a> <a href="https://linkedin.com"><img src="https://shields.io" height="23" alt="LinkedIn" /></a>
 
 I work on backend services, asynchronous job queues, and data ingestion pipelines. My primary interest is in building reliable distributed systems, transactional APIs, and background workers using Python, Go, PostgreSQL, and Redis.
 
@@ -9,16 +9,16 @@ I work on backend services, asynchronous job queues, and data ingestion pipeline
 
 ### Projects
 
-**[VERO SafeGuard](https://github.com/Karthik-Valmiki/VERO_SafeGuard)**  
+**[VERO SafeGuard](https://github.com)**  
 Parametric insurance engine that tracks external disruption events and automates claim payouts.
 
-**[AsyncZ](https://github.com/Karthik-Valmiki/AsyncZ)**  
+**[AsyncZ](https://github.com)**  
 Asynchronous job queue and worker system built with FastAPI, PostgreSQL, and Redis for background task execution.
 
-**[GeoLint](https://github.com/Karthik-Valmiki/GeoLint)**  
+**[GeoLint](https://github.com)**  
 Asynchronous ingestion and validation pipeline for processing geospatial vector files.
 
-**[Kanon](https://github.com/Karthik-Valmiki/Kanon)**  
+**[Kanon](https://github.com)**  
 Platform for website auditing, AI discoverability checks, and agent skill evaluation.
 
 ---
@@ -26,7 +26,7 @@ Platform for website auditing, AI discoverability checks, and agent skill evalua
 ### Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,go,js,fastapi,postgres,redis,docker,git,githubactions" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev" alt="Tech Stack Icons" />
 </p>
 
 SQL · SQLAlchemy · REST APIs · pytest · k6
