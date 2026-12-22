@@ -19,10 +19,10 @@ Parametric insurance engine that tracks external disruption events and automates
 **[AsyncZ](https://github.com/Karthik-Valmiki/AsyncZ)**  
 Asynchronous job queue and worker system built with FastAPI, PostgreSQL, and Redis for background task execution.
 
-**[GeoLint](https://github.com)**  
+**[GeoLint](https://github.com/Karthik-Valmiki/GeoLint)**  
 Asynchronous ingestion and validation pipeline for processing geospatial vector files.
 
-**[Kanon](https://github.com)**  
+**[Kanon](https://github.com/Karthik-Valmiki/Kanon)**  
 Platform for website auditing, AI discoverability checks, and agent skill evaluation.
 
 ---
