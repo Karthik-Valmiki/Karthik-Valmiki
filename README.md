@@ -13,7 +13,7 @@ I work on backend services, asynchronous job queues, and data ingestion pipeline
 
 ### Projects
 
-**[VERO SafeGuard](https://github.com)**  
+**[VERO](https://github.com/VERO)**  
 Parametric insurance engine that tracks external disruption events and automates claim payouts.
 
 **[AsyncZ](https://github.com/Karthik-Valmiki/AsyncZ)**  
